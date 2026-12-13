@@ -1,0 +1,6 @@
+set -eo pipefail
+node marks.mjs
+for i in rev speed temp fuel boost; do
+inkscape "$i.svg" --export-filename="$i.png" 2>/dev/null
+ffmpeg -v error -y -i "$i.png" -pix_fmt rgba -f rawvideo "$i.bin"
+done

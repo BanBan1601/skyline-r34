@@ -62,7 +62,9 @@ The film checks use ffprobe. The other tests cover camera continuity, simulated 
 
 ## GitHub Pages
 
-The checked-in [docs](docs) directory is the production build. Pages serves it from the main branch at `/skyline-r34/`. After editing the source, rebuild and commit the refreshed output alongside the source. Media URLs are relative to the project, including dynamically loaded film chapters, the vehicle and the fallback frame packs.
+The production build lives in [docs](docs) on the main branch. Its contents also form the root of the `gh-pages` deployment branch. After editing the source, rebuild, commit the refreshed output and publish the contents of `docs` to that branch. Media URLs are relative to the project, including dynamically loaded film chapters, the vehicle and the fallback frame packs.
+
+The 32-second web edition of Afterglow keeps all 768 frames at 1920 × 816 and 24 fps. A two-pass H.264 encode reduced the file from 18.48 MB to 9.44 MB. The AAC audio was copied unchanged.
 
 ## Sources and scope
 

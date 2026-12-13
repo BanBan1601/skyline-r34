@@ -1,0 +1,10 @@
+/* Temporary line boxes keep each heading's normal layout and baseline. */
+.type-line { display: block; white-space: nowrap }
+.type-line > span { display: inline-block; vertical-align: top }
+@media (prefers-reduced-motion: no-preference) {
+  .eyebrow.draw-accent::before {
+    transform-origin: left center;
+    animation: draw-rule .58s cubic-bezier(.19,.75,.19,1) backwards;
+  }
+  @keyframes draw-rule { from { transform: scaleX(0) } to { transform: scaleX(1) } }
+}

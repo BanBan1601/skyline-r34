@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="zh-HK">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>Making the R34 · BanBan1601</title>
+  <meta name="description" content="How a bilingual Skyline GT-R product experience took shape through six design conversations, with interactive comparisons of the lighting and cockpit films.">
+  <meta name="theme-color" content="#0c1119">
+  <meta property="og:title" content="Making the R34 · BanBan1601">
+  <meta property="og:image" content="https://banban1601.github.io/skyline-r34/images/side-motion.webp">
+  <link rel="icon" href="./emblem.svg">
+  <script type="module" crossorigin src="./assets/process-BtQIND2-.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/motion-DLFOpVee.js">
+  <link rel="stylesheet" crossorigin href="./assets/process-BvOTz5-B.css">
+</head>
+<body>
+  <header>
+    <nav aria-label="Project">
+      <a class="return" href="./"><span aria-hidden="true">←</span> <span data-en="View the R34">睇返成品</span></a>
+      <a class="by" href="https://github.com/BanBan1601">BANBAN1601</a>
+      <button id="language" type="button" data-en="繁中">EN</button>
+    </nav>
+    <div class="hero">
+      <img src="./images/side-motion.webp" fetchpriority="high" width="1672" height="941" alt="">
+      <div>
+        <p class="marker">DESIGN JOURNAL &nbsp; / &nbsp; 01—06</p>
+        <h1 data-en="Making the R34">R34 製作紀錄</h1>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section class="lead">
+      <div class="eyeline"><span>BNR34</span><span>WEB DESIGN &amp; MOTION</span></div>
+      <h2 data-en="How should a 1999 sports car feel on a screen today?">一架 1999 年面世嘅跑車，今日喺螢幕上應該係點？</h2>
+      <p data-en="I wanted people to remember the four red lights first. Then I wanted them to sit behind the wheel, hear the revs rise and pick a colour. The specification sheet could wait until they had a question.">我想你第一眼記得嗰四盞紅燈，跟住坐入駕駛席，聽住轉速升高，再揀一隻自己鍾意嘅車色。到你好奇架車點運作，規格表就喺手邊。</p>
+      <p class="context" data-en="I set the brief and reviewed successive versions. ChatGPT helped with the design, implementation, images, rendering and tests. These six edits pair excerpts and summaries of my feedback with the changes we made. English quotations are translated where needed.">我負責定方向、試用同逐版提出意見。ChatGPT 協助設計、寫程式、製作圖像、渲染同測試。以下六次改動配對話節錄同摘要，記低每個決定點樣落實。英文版部分引文為翻譯。</p>
+      <div class="jumps">
+        <a href="#light" data-en="Compare the lighting ↓">比較車身光影 ↓</a>
+        <a href="#cabin" data-en="Compare the films ↓">比較座艙影片 ↓</a>
+      </div>
+    </section>
+
+    <section class="spread" id="brief">
+      <div class="chapter"><span>01</span><span>PRODUCT</span></div>
+      <div>
+        <h2 data-en="Give the visitor a choice.">畀人親手揀一架車。</h2>
+        <blockquote data-en="“I want to turn this into a product site, like somewhere you’d go to buy a car.”">「我想將呢個網站改成一個，like 賣車或者一個 product 嘅網站啦。」</blockquote>
+        <p data-en="I used Porsche’s product pages as a reference for pacing. The design decision was to make the first action personal. Choose one of five finishes, rotate the car and take the selection into a draft enquiry. The colour stays on the device if you save it.">我以 Porsche 嘅產品頁做節奏參考，先諗訪客第一步可以做乜。最後決定畀人揀五款車色、轉動車身，再將選擇帶入查詢草稿。撳儲存，呢部裝置就會記得你揀過嘅顏色。</p>
+        <a class="more" href="./#studio" data-en="Try the configurator ↗">試玩車色配置 ↗</a>
+      </div>
+    </section>
+    <figure class="panorama"><img loading="lazy" src="./images/expressway.webp" width="1672" height="941" alt="Bayside Blue Skyline GT-R R34"><figcaption data-en="The road view uses a body mask to keep paint changes off the road and sky.">公路預覽用車身遮罩限制上色範圍，保留路面同天空嘅顏色。</figcaption></figure>
+
+    <section class="spread" id="data">
+      <div class="chapter"><span>02</span><span>ENGINE</span></div>
+      <div>
+        <h2 data-en="Put the numbers to work.">轉一下，睇懂兩個峰值。</h2>
+        <blockquote data-en="“Keep the technical and informational details.”">「但係係啱啱嗰啲 technical 同埋 informational 嘅細節你都仲係可以保留嘅。」</blockquote>
+        <p data-en="A single control links the piston animation to torque and power. Stop at 4,400 rpm and torque peaks at 392 N·m. Continue to 6,800 rpm and power reaches 280 PS. The curve between those reference points is an illustration. The full specifications have their own section.">拖動轉速滑桿，活塞動畫、扭力同馬力會一齊變。停喺 4,400 rpm，扭力去到 392 N·m。再拉到 6,800 rpm，馬力先去到 280 PS。兩個峰值之間用插值示意，完整規格就獨立保留。</p>
+        <a class="more" href="./#performance" data-en="Change the engine speed ↗">調校引擎轉速 ↗</a>
+      </div>
+    </section>
+
+    <section class="spread" id="motion">
+      <div class="chapter"><span>03</span><span>CAMERA</span></div>
+      <div>
+        <h2 data-en="Make the camera follow the hand.">碌得快，鏡頭都要跟得順。</h2>
+        <blockquote lang="en">“The animation of the move of camara is not smooth.”</blockquote>
+        <p data-en="Modernity was hard to define. Reversing a scroll gave us a concrete test. The camera should slow, turn and settle without jumping. We used a critically damped response based on elapsed time, then checked the motion at five simulated refresh rates.">「有時代感」幾難量度。試吓碌到一半突然反方向，就有一個具體判準。鏡頭要減速、回轉、停低，途中唔應該跳位。我哋採用按時間計算嘅臨界阻尼，再模擬五種更新率檢查走勢。</p>
+        <a class="more" href="./#orbit" data-en="Explore the orbit ↗">睇環繞鏡頭 ↗</a>
+      </div>
+    </section>
+    <figure class="motion-test">
+      <div class="chart-head"><span data-en="Camera position">鏡頭位置</span><button type="button" id="replay" data-en="Replay  ↻">重播 ↻</button></div>
+      <svg id="plot" viewBox="0 0 900 220" role="img" aria-labelledby="curve-title" preserveAspectRatio="none">
+        <title id="curve-title" data-en="The camera smoothly follows three sudden changes in scroll position.">鏡頭平滑跟隨三次突然改變嘅滾動位置。</title>
+        <path class="grid" d="M0 20H900 M0 110H900 M0 200H900"/>
+        <path class="goal" d="M0 200 H90 V20 H405 V160 H675 V65 H900"/>
+        <path id="trace" pathLength="1"/>
+      </svg>
+      <div class="legend"><span data-en="Scroll target">滾動目標</span><span data-en="Camera response">鏡頭反應</span></div>
+      <figcaption data-en="This diagram runs the same follow() function as the site. The automated checks simulate 30, 60, 90, 120 and 144 Hz.">圖表使用網站同一個 follow() 函數。自動測試模擬 30、60、90、120 同 144 Hz。</figcaption>
+    </figure>
+
+    <section class="spread" id="type">
+      <div class="chapter"><span>04</span><span>TYPE</span></div>
+      <div>
+        <h2 data-en="Let the words arrive on cue.">文字都有出場時間。</h2>
+        <blockquote data-en="“When I scroll down, I want the words to animate into view.”">「我想我向下碌嘅時候，啲字會有 animation 咁樣 show 出嚟。」</blockquote>
+        <p data-en="A short Chinese headline and its English translation rarely wrap in the same place. We measure the actual lines, reveal each in order and let the paragraph follow. Reduced motion keeps the text visible immediately.">同一句標題譯成英文，換行位置就變咗。我哋先量度瀏覽器實際排出嘅行，再逐行帶入標題，最後先出內文。開啟「減少動態效果」時文字會即時顯示。</p>
+        <a class="more" href="./#design" data-en="See the typography ↗">睇外觀設計段落 ↗</a>
+      </div>
+    </section>
+
+    <section class="spread" id="light">
+      <div class="chapter"><span>05</span><span>LIGHT</span></div>
+      <div>
+        <h2 data-en="Where does the still image end?">相片喺邊一刻變成 3D？</h2>
+        <blockquote lang="en">“the transition from the first image to the 3D model not smooth enough and the reflection of lights in 3D model not good as in the image.”</blockquote>
+        <p data-en="The giveaway was the light along the shoulder of the car. The first live frame now matches the opening crop. Long studio highlights follow the panels and the tail lights reflect in the floor. Compare the rear wing and the surface under the bumper.">最容易穿崩嘅位置係車身肩線。第一格 3D 畫面要對準封面構圖，長條燈嘅反光要跟住鈑件走，地面亦要映到尾燈。拖動分界線，留意尾翼同泵把下面嘅光影。</p>
+      </div>
+    </section>
+    <figure>
+      <div class="comparison" id="paint-compare">
+        <img loading="lazy" src="./models/night/rear.webp" alt="Revised studio lighting">
+        <img loading="lazy" class="earlier" src="./process/previous-light.webp" alt="Early lighting study">
+        <span class="handle" aria-hidden="true">↔</span>
+        <input type="range" value="46" min="0" max="100" aria-label="車身光影前後比較" data-label="Compare lighting versions">
+      </div>
+      <figcaption class="labels"><span data-en="Earlier render">初版渲染</span><span data-en="Drag to compare">拖動比較</span><span data-en="Final render">最終渲染</span></figcaption>
+    </figure>
+
+    <section class="spread" id="cabin">
+      <div class="chapter"><span>06</span><span>COCKPIT</span></div>
+      <div>
+        <h2 data-en="One car, even between cuts.">相片同影片，要似同一架車。</h2>
+        <blockquote data-en="“I want the interior in the film to look as detailed and beautiful as the photo.”">「我想你將條片嗰個內部整到好似嗰幅相咁 detail 咁靚。」</blockquote>
+        <p data-en="The first film showed white dials, a MOMO wheel and a blue gear knob. In the gallery the dials were black, the wheel carried the GT-R badge and the lever had red stitching. We rebuilt the cockpit shots around those details and animated the needles separately.">舊片有白底錶、MOMO 軚盤同藍色波棍。圖集就係黑底錶、GT-R 軚盤同紅線黑皮波棍。我哋用圖集做材質，重新製作座艙鏡頭，再將紅色指針獨立做成動畫。</p>
+        <p data-en="The new shots fill seconds 14–20 of Afterglow. Before web compression we verified that the other 624 frames stayed identical. The music in both films also matched the original audio hashes.">主片《Afterglow》換咗第 14 至 20 秒。網頁壓縮前逐格核對過，剪接母版其餘 624 格畫面完全相同。兩條片嘅音訊雜湊值亦同原版一致。</p>
+        <a class="more" href="./#cabin" data-en="Watch the ten-second film ↗">睇十秒座艙短片 ↗</a>
+      </div>
+    </section>
+    <figure>
+      <div class="shots" role="group" aria-label="座艙鏡頭" data-label="Cockpit shots">
+        <button data-shot="wide" aria-pressed="true" data-en="Wide">全景</button>
+        <button data-shot="dial" aria-pressed="false" data-en="Instruments">儀錶</button>
+        <button data-shot="lever" aria-pressed="false" data-en="Gear lever">波棍</button>
+      </div>
+      <div class="comparison cinema">
+        <img loading="lazy" src="./process/after-wide.webp" alt="Revised cockpit film">
+        <img loading="lazy" class="earlier" src="./process/before-wide.webp" alt="First cockpit film">
+        <span class="handle" aria-hidden="true">↔</span>
+        <input type="range" min="0" max="100" value="46" aria-label="座艙前後比較" data-label="Compare film versions">
+      </div>
+      <figcaption class="labels"><span data-en="Earlier film">舊版</span><span data-en="Matching timecodes">同一時間點</span><span data-en="Final film">新版</span></figcaption>
+    </figure>
+    <section class="closing">
+      <p class="marker">R34 &nbsp; / &nbsp; V·spec II</p>
+      <h2 data-en="Take the driver’s seat.">坐上駕駛席。</h2>
+      <a class="more" href="./" data-en="View the finished site ↗">睇完整網站 ↗</a>
+      <a class="more" href="https://github.com/BanBan1601/skyline-r34" data-en="Source on GitHub ↗">GitHub 原始碼 ↗</a>
+    </section>
+  </main>
+  <footer><span>BanBan1601 &nbsp; / &nbsp; Independent portfolio project</span><a href="./models/CREDITS.txt">3D · Ddiaz Design · CC BY-NC-SA 4.0</a></footer>
+</body>
+</html>

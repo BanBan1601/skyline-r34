@@ -1,0 +1,20 @@
+{
+  "name": "skyline-r34-showcase",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node tests/motion.mjs && node tests/pages.mjs",
+    "test:film": "node tests/films.mjs docs"
+  },
+  "dependencies": {
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "vite": "7.2.2"
+  },
+  "description": "A bilingual Nissan Skyline GT-R R34 experience and design case study"
+}

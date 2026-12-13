@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 84" role="img" aria-label="GT-R">
+  <defs>
+    <linearGradient id="chrome" x2="0" y2="1">
+      <stop stop-color="#ffffff"/><stop offset=".43" stop-color="#e5e9ec"/><stop offset=".54" stop-color="#adb7c1"/><stop offset="1" stop-color="#f5f7f9"/>
+    </linearGradient>
+    <linearGradient id="paint" x2="0" y2="1">
+      <stop stop-color="#ff5449"/><stop offset=".5" stop-color="#eb1226"/><stop offset="1" stop-color="#c60013"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#chrome)" d="M46 3H11Q3 3 3 11V28Q3 35 11 35H46V17H24V23H37V28H15Q12 28 12 25V13Q12 10 16 10H46ZM49 3H98V11H78V35H69V11H49Z"/>
+  <path stroke="url(#chrome)" stroke-width="3.2" fill="url(#paint)" fill-rule="evenodd" d="M8 38H68C83 38 92 41 92 51C92 59 85 63 71 64L95 80H68L44 64H33V80H16V45H8ZM33 46V56H63C71 56 74 54 74 51C74 48 71 46 64 46Z"/>
+</svg>
